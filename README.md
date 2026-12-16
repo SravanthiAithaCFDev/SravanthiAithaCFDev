@@ -47,6 +47,9 @@ domain.
 
 - Adobe Certified ColdFusion Developer
 - Professional Scrum Master (PSM I)
+- Prompt Engineering Certification (Coursiv)
+- Chatbot Creation Certification using Chatfuel (Coursera)
+
 
 ## 🚀 Areas of Interest
 
