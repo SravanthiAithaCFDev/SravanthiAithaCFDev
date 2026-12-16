@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Sravanthi Aitha 👋
 
-<!--
-**SravanthiAithaCFDev/SravanthiAithaCFDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Senior ColdFusion Developer
+### Adobe Certified | 14+ Years of IT Experience
 
-Here are some ideas to get you started:
+I am an experienced ColdFusion Developer specializing
+in enterprise web application development,
+modernization, and production support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have over 14 years of professional IT experience,
+including approximately 7 years in the insurance
+domain.
+
+## 💻 Technical Expertise
+
+- Adobe ColdFusion / CFML
+- ColdFusion Components (CFCs)
+- SQL Server and DB2
+- JavaScript, HTML, CSS
+- REST API Integration
+- Application Modernization
+- Production Support
+- Database Troubleshooting
+- Application Security
+
+## 🏢 Professional Experience
+
+### Oregon Department of Transportation (ODOT)
+
+- Supported ColdFusion application modernization.
+- Worked on ColdFusion 2023 migration activities.
+- Troubleshot deployment and permission issues.
+- Modernized legacy navigation using HTML and CSS.
+- Supported database compatibility troubleshooting.
+- Performed application smoke testing.
+
+### Insurance Domain Experience
+
+- Approximately 7 years of insurance domain experience.
+- Worked on enterprise insurance applications.
+- Experience with claims-related functionality.
+- Application development and maintenance.
+- Production issue investigation and resolution.
+- SQL database integration.
+
+## 🏆 Certifications
+
+- Adobe Certified ColdFusion Developer
+- Professional Scrum Master (PSM I)
+
+## 🚀 Areas of Interest
+
+- Enterprise Application Modernization
+- ColdFusion Development
+- REST API Integration
+- SQL Performance Optimization
+- Application Security
+- Modern Web Technologies
+
+## 📂 Portfolio Projects
+
+Projects demonstrating my technical experience,
+problem-solving skills, and continued learning
+will be featured here.
