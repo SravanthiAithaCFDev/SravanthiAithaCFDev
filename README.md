@@ -62,6 +62,71 @@ domain.
 
 ## 📂 Portfolio Projects
 
-Projects demonstrating my technical experience,
-problem-solving skills, and continued learning
-will be featured here.
+Welcome to my technical portfolio!
+
+This portfolio showcases independently developed examples
+inspired by my professional experience developing,
+modernizing, and supporting enterprise ColdFusion applications.
+
+### 1. ColdFusion Application Migration to 2023
+
+**Status:** Completed (Sample Application Tested on ColdFusion 2023)
+
+Demonstrates application compatibility assessment,
+code modernization, deployment troubleshooting,
+and multi-environment testing.
+
+Inspired by my experience supporting the migration
+of 15 ColdFusion applications at ODOT.
+
+**Technologies:**
+ColdFusion, CFML, VS Code, SQL Server, DB2,
+FusionReactor
+
+https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization/tree/main/01-coldfusion-application-migration
+
+## Validation Status
+
+**Status: Completed – Portfolio Demonstration**
+
+The sample ColdFusion application was successfully
+deployed and tested on a local Adobe ColdFusion 2023 server.
+
+### Validation Results
+
+- Application deployment: Successful
+- Application execution: Successful
+- Functional testing: Passed
+- Observed application behavior: As expected
+
+### Test Environment
+
+- Application Server: Adobe ColdFusion 2023
+- Environment: Local Development
+- Validation: Manual Functional Testing
+
+Note: This project demonstrates application modernization
+and migration-related development practices.
+
+The code examples were independently developed and do not
+contain proprietary ODOT application code.
+
+### 2. Legacy Flash Navigation Modernization
+
+**Status:** Sample Implementation Available
+
+Demonstrates modernization of legacy Flash-based
+navigation using HTML5, CSS, and JavaScript.
+
+**Technologies:**
+ColdFusion, HTML5, CSS, JavaScript
+
+https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization/tree/main/02-flash-navigation-modernization
+
+---
+
+### Continued Development
+
+I am continuing to expand this portfolio with practical
+ColdFusion development, application modernization,
+database integration, and troubleshooting examples.
