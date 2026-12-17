@@ -85,31 +85,6 @@ FusionReactor
 
 https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization/tree/main/01-coldfusion-application-migration
 
-## Validation Status
-
-**Status: Completed – Portfolio Demonstration**
-
-The sample ColdFusion application was successfully
-deployed and tested on a local Adobe ColdFusion 2023 server.
-
-### Validation Results
-
-- Application deployment: Successful
-- Application execution: Successful
-- Functional testing: Passed
-- Observed application behavior: As expected
-
-### Test Environment
-
-- Application Server: Adobe ColdFusion 2023
-- Environment: Local Development
-- Validation: Manual Functional Testing
-
-Note: This project demonstrates application modernization
-and migration-related development practices.
-
-The code examples were independently developed and do not
-contain proprietary ODOT application code.
 
 ### 2. Legacy Flash Navigation Modernization
 
