@@ -1,107 +1,182 @@
-# Hi, I'm Sravanthi Aitha 👋
+# Hi, I'm Sravanthi Aitha! 👋
 
-## Senior ColdFusion Developer
-### Adobe Certified | 14+ Years of IT Experience
+### Adobe Certified ColdFusion Developer | Full-Stack Developer | PSM I
 
-I am an experienced ColdFusion Developer specializing
-in enterprise web application development,
-modernization, and production support.
+I'm an experienced Full-Stack ColdFusion Developer with
+14 years of IT experience specializing in enterprise
+application development, maintenance, modernization,
+and production support.
 
-I have over 14 years of professional IT experience,
-including approximately 7 years in the insurance
-domain.
+My technical background includes Adobe ColdFusion,
+CFML, SQL Server, Oracle, JavaScript, REST API
+integration, and legacy application modernization.
 
-## 💻 Technical Expertise
-
-- Adobe ColdFusion / CFML
-- ColdFusion Components (CFCs)
-- SQL Server and DB2
-- JavaScript, HTML, CSS
-- REST API Integration
-- Application Modernization
-- Production Support
-- Database Troubleshooting
-- Application Security
-
-## 🏢 Professional Experience
-
-### Oregon Department of Transportation (ODOT)
-
-- Supported ColdFusion application modernization.
-- Worked on ColdFusion 2023 migration activities.
-- Troubleshot deployment and permission issues.
-- Modernized legacy navigation using HTML and CSS.
-- Supported database compatibility troubleshooting.
-- Performed application smoke testing.
-
-### Insurance Domain Experience
-
-- Approximately 7 years of insurance domain experience.
-- Worked on enterprise insurance applications.
-- Experience with claims-related functionality.
-- Application development and maintenance.
-- Production issue investigation and resolution.
-- SQL database integration.
-
-## 🏆 Certifications
-
-- Adobe Certified ColdFusion Developer
-- Professional Scrum Master (PSM I)
-- Prompt Engineering Certification (Coursiv)
-- Chatbot Creation Certification using Chatfuel (Coursera)
-
-
-## 🚀 Areas of Interest
-
-- Enterprise Application Modernization
-- ColdFusion Development
-- REST API Integration
-- SQL Performance Optimization
-- Application Security
-- Modern Web Technologies
-
-## 📂 Portfolio Projects
-
-Welcome to my technical portfolio!
-
-This portfolio showcases independently developed examples
-inspired by my professional experience developing,
-modernizing, and supporting enterprise ColdFusion applications.
-
-### 1. ColdFusion Application Migration to 2023
-
-**Status:** Completed (Sample Application Tested on ColdFusion 2023)
-
-Demonstrates application compatibility assessment,
-code modernization, deployment troubleshooting,
-and multi-environment testing.
-
-Inspired by my experience supporting the migration
-of 15 ColdFusion applications at ODOT.
-
-**Technologies:**
-ColdFusion, CFML, VS Code, SQL Server, DB2,
-FusionReactor
-
-https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization/tree/main/01-coldfusion-application-migration
-
-
-### 2. Legacy Flash Navigation Modernization
-
-**Status:** Sample Implementation Available
-
-Demonstrates modernization of legacy Flash-based
-navigation using HTML5, CSS, and JavaScript.
-
-**Technologies:**
-ColdFusion, HTML5, CSS, JavaScript
-
-https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization/tree/main/02-flash-navigation-modernization
+I enjoy solving complex technical problems,
+improving existing applications, and exploring
+modern development practices.
 
 ---
 
-### Continued Development
+## 💻 Technical Skills
 
-I am continuing to expand this portfolio with practical
-ColdFusion development, application modernization,
-database integration, and troubleshooting examples.
+**Backend Development**
+- Adobe ColdFusion / CFML
+- ColdFusion Components (CFCs)
+- REST API Integration
+- JSON and XML Processing
+- SQL Server and Oracle
+
+**Frontend Development**
+- HTML5, CSS3
+- JavaScript
+- Bootstrap
+- Responsive Web Design
+
+**Application Modernization**
+- ColdFusion Version Migration
+- Legacy Application Modernization
+- Application Compatibility Analysis
+- Code Refactoring
+- Deployment Troubleshooting
+
+**Development Tools**
+- Visual Studio Code
+- Git / GitHub
+- ColdFusion Administrator
+- FusionReactor
+
+**Testing and Support**
+- Functional Testing
+- Smoke Testing
+- Test Scenario Development
+- Application Monitoring
+- Production Troubleshooting
+
+---
+
+## 📂 Portfolio Projects
+
+My portfolio contains independently developed
+technical demonstrations inspired by my
+professional experience.
+
+### 1. ColdFusion Application Modernization
+
+**Repository:**
+[ColdFusion Application Modernization](https://github.com/SravanthiAithaCFDev/coldfusion-application-modernization)
+
+This repository demonstrates approaches to
+modernizing and migrating legacy enterprise
+ColdFusion applications.
+
+**Projects:**
+
+**ColdFusion Application Migration to 2023**
+- Application compatibility assessment
+- ColdFusion Administrator Code Analyzer
+- VS Code compatibility searches
+- CFML code modifications
+- File change tracking
+- Test scenario development
+- Multi-environment validation workflows
+- FusionReactor monitoring and troubleshooting
+
+Inspired by my professional experience supporting
+the migration of 15 ColdFusion applications at ODOT.
+
+**Legacy Flash Navigation Modernization**
+- Legacy Flash navigation replacement
+- HTML5, CSS, and JavaScript
+- Responsive navigation
+- Modern frontend development practices
+
+**Validation:**
+Both sample projects were successfully deployed
+and tested on Adobe ColdFusion 2023 locally.
+
+---
+
+### 2. ColdFusion REST API Integration
+
+**Repository:**
+[ColdFusion REST API Integration](https://github.com/SravanthiAithaCFDev/coldfusion-rest-api-integration)
+
+This repository demonstrates REST API integration
+using ColdFusion Components and HTTP requests.
+
+The examples use fictional insurance claims
+scenarios inspired by my insurance-domain experience.
+
+**Project 01: REST API Integration - GET**
+
+- HTTP GET requests using cfhttp
+- Request parameters using cfhttpparam
+- JSON response validation and deserialization
+- REST API response processing
+- HTTP status code handling
+- Input validation
+- API error handling
+- Reusable ColdFusion Components
+
+**Validation:**
+The GET integration sample was successfully
+deployed and tested on Adobe ColdFusion 2023 locally.
+
+**Planned Enhancements:**
+- REST API POST integration
+- REST API PUT integration
+- REST API DELETE integration
+- Additional XML and JSON integration examples
+
+---
+
+## 🚀 Professional Experience Highlights
+
+- 14 years of professional IT experience.
+- Extensive experience developing and supporting
+  enterprise ColdFusion applications.
+- Supported migration activities involving
+  15 ODOT ColdFusion applications.
+- Experience with SQL Server and Oracle databases.
+- Experience developing and consuming REST APIs.
+- Application troubleshooting and production support.
+- Cross-functional collaboration with developers,
+  testers, and business stakeholders.
+
+---
+
+## 📚 Continuous Learning
+
+I'm continuously expanding my technical knowledge
+in application modernization, REST API integration,
+cloud technologies, and AI-assisted development.
+
+My GitHub portfolio reflects my commitment to
+hands-on learning, practical implementation,
+and sharing technical knowledge.
+
+---
+
+## 🏅 Certifications
+
+- Adobe Certified ColdFusion Developer
+- Professional Scrum Master I (PSM I)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm interested in connecting with developers,
+technical professionals, and organizations
+working on enterprise application development,
+ColdFusion modernization, and REST API integration.
+
+Feel free to explore my repositories and connect
+with me on LinkedIn!
+
+---
+
+*All portfolio demonstrations are independently
+developed and contain fictional or sample data.
+No proprietary employer code or confidential
+information is included.*
